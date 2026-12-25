@@ -1,0 +1,125 @@
+[
+{
+"id": "orchestra",
+"kind": "insts",
+"name": "Orchestra Hall",
+"desc": "Violins, cellos, horns, winds. Recorded for real.",
+"tag": "Orchestra",
+"color": "#d9764a",
+"items": [
+"violin",
+"violins",
+"violas",
+"cellos",
+"contrabass",
+"pizz",
+"harp",
+"flute",
+"clarinet",
+"oboe",
+"bassoon",
+"trumpet",
+"mutetpt",
+"trombone",
+"horn",
+"tuba"
+],
+"lic": "CC0"
+},
+{
+"id": "keys",
+"kind": "insts",
+"name": "Keys Vault",
+"desc": "Studio grand, upright, tines, clav, organ.",
+"tag": "Keys",
+"color": "#78a7ff",
+"items": [
+"grand",
+"upright",
+"rhodes",
+"fmep",
+"clav",
+"harpsi",
+"organ"
+],
+"lic": "CC0 / CC-BY 3.0"
+},
+{
+"id": "band",
+"kind": "insts",
+"name": "Band Room",
+"desc": "Guitars, basses, sax. Plug and play.",
+"tag": "Band",
+"color": "#ff5d5d",
+"items": [
+"nylon",
+"steel",
+"cleangtr",
+"mutegtr",
+"drivegtr",
+"distgtr",
+"fingerbass",
+"pickbass",
+"slapbass",
+"fretless",
+"upbass",
+"tenorsax",
+"sopsax",
+"altosax"
+],
+"lic": "CC0 / CC-BY 3.0"
+},
+{
+"id": "world",
+"kind": "insts",
+"name": "World Tour",
+"desc": "Koto, sitar, kalimba, balafon, shakuhachi.",
+"tag": "World",
+"color": "#a8e34b",
+"items": [
+"koto",
+"sitar",
+"kalimba",
+"balafon",
+"dantranh",
+"strumstick",
+"shaku",
+"pan",
+"steeldrum",
+"ocarina",
+"recorder",
+"harmonica"
+],
+"lic": "CC0 / CC-BY 3.0"
+},
+{
+"id": "mallets",
+"kind": "insts",
+"name": "Bells and Mallets",
+"desc": "Vibes, marimba, glock, music box, tubular.",
+"tag": "Mallets",
+"color": "#4de3c1",
+"items": [
+"vibes",
+"marimba",
+"glock",
+"xylo",
+"tubular",
+"musicbox"
+],
+"lic": "CC0 / CC-BY 3.0"
+},
+{
+"id": "voices",
+"kind": "insts",
+"name": "Voices",
+"desc": "Choir aahs and soft oohs.",
+"tag": "Voice",
+"color": "#ff5fa2",
+"items": [
+"choir",
+"oohs"
+],
+"lic": "CC-BY 3.0"
+}
+]

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+<title>SoundDojo</title>
+<meta name="description" content="Make beats on your phone. Hum a tune, get a real instrument.">
+<meta name="theme-color" content="#1a2025">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="SoundDojo">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta property="og:title" content="SoundDojo">
+<meta property="og:description" content="Make beats on your phone. Hum a tune, get a real instrument.">
+<meta property="og:image" content="icons/icon-512.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="css/app.css">
+<link rel="modulepreload" href="js/main.js">
+</head>
+<body>
+<div id="app">
+  <header id="top"></header>
+  <main id="stage"><section class="pane" id="upper"></section><div id="split" role="separator" aria-label="Resize panes"></div><section class="pane" id="lower"></section></main>
+  <div id="bar" role="toolbar" aria-label="Transport"></div>
+  <nav id="dock" aria-label="Views"></nav>
+</div>
+<div id="busy"><i></i></div>
+<div id="ov"></div>
+<div id="toast" aria-live="polite"></div>
+<div id="splash"><h1>SoundDojo</h1><p class="dim">Loading…</p></div>
+<noscript>SoundDojo needs JavaScript.</noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

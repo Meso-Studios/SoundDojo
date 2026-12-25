@@ -1,0 +1,3 @@
+// Heavy work in a worker. run(op, data) -> promise
+let w, n = 0; const wait = new Map;
+export function run(op, d, onP, transfer = []) { if (!w) { w = new Worker(new URL('./jobs-worker.js', import.meta.url), { type: 'module' }); w.onmessage = ({ data: m }) => { const j = wait.get(m.id); if (!j) return; if (m.p != null) return j.onP && j.onP(m.p); wait.delete(m.id); m.err ? j.no(Error(m.err)) : j.ok(m.r); }; w.onerror = e => { for (const j of wait.values()) j.no(Error(e.message || 'worker fail')); wait.clear(); }; } return new Promise((ok, no) => { wait.set(++n, { ok, no, onP }); w.postMessage({ id: n, op, d }, transfer); }); }
